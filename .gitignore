@@ -1,0 +1,6 @@
+*.csv
+!improved/out/*.csv
+*.pdf
+*.zip
+__pycache__/
+improved/test/tmp/

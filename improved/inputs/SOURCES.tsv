@@ -1,0 +1,2 @@
+address	date	sha256	file	note
+https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?date=2024:2025&format=json&per_page=1000	2026-12-11	87bf80624ef7b131438f1518ae509810c4b337e6d6e5fb336899dc07a0f892ae	wdi_gdp.csv	countries only (country list https://api.worldbank.org/v2/country?format=json&per_page=400); 386 country-years

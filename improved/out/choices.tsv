@@ -1,0 +1,12 @@
+choice	options	chosen	why	paper line
+Form of the GDP weight	poststrat (each nation's weights sum to its GDP share times N); gdpshare (weight proportional to the nation's GDP share, not divided by its respondent count)	poststrat	"To adjust for differences in response rates" points to a correction of each nation's respondent count to its GDP share	2.txt lines 1825 to 1826
+GDP series	World Bank WDI NY.GDP.MKTP.CD; IMF WEO; other	World Bank WDI NY.GDP.MKTP.CD (current US dollars)	public, answers a script, covers about 200 countries; the report names no source	not stated
+GDP year	2025; 2024	2025, a nation with no 2025 value takes its 2024 value	the last full year before the field dates (4 May to 8 June 2026); 2025 values exist for 186 countries, 2024 for 200	2.txt line 1823 (field dates); year not stated
+Nations in the GDP total	nations present in the sample; all nations	nations present in the sample	weights must sum to N over respondents; nations with no respondent cannot carry weight	not stated
+Sample on which weights are built	full sample; within each size group	full sample	one weight per respondent for all exhibits	not stated
+Respondents not asked about agents (no regular AI use)	counted as No use of agents; a fifth row "not asked"	counted as No use of agents	"rebased to the full sample", and each printed column of Exhibit 2 sums to 100 over four phases	2.txt line 163
+Size cut	1 billion or more; more than 1 billion	1 billion or more	three of four wordings say at least (lines 155, 164, 177); "more than" only in the method note	2.txt lines 155, 164, 177, 1825
+Do-not-know answers on agent use	dropped from numerator and denominator; counted as No use of agents	dropped	usual practice; the report says nothing	not stated
+Scaling answers	scaling and fully scaled joined; scaling only	joined as At least scaling	the label "At least scaling"	2.txt line 173
+Respondents with no size answer	left out of Exhibit 2; kept in the weights	left out of Exhibit 2, kept in the weights	595 + 1,035 = 1,630 of 1,719 printed by size group	2.txt lines 164, 1825
+Size groups used when weights are built within size (--within size)	cut at 1 billion or more; more than 1 billion	1 billion or more, fixed in 01_weights.py	the within-size option is an alternative only; if 02_exhibit2.py is run with --cut gt, rebuild the weights on the full sample (the default) so the groups agree	not stated
